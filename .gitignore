@@ -1,0 +1,8 @@
+# Only the WCS files are tuning. Everything else in the boot server's
+# /gemini/GEM5/gnirs/DC/DC/data (screens, .pv, .db, chip, default.*) is owned
+# and reinstalled by the gnirsdc-2-vme RPM, so it is not tracked here.
+# Dated backups beside the live files (gnirs_3_short.wcs.20261201) are tracked.
+/*
+!/.gitignore
+!/*.wcs
+!/*.wcs.*
